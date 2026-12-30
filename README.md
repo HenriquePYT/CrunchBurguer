@@ -29,10 +29,6 @@
 - [Features](#-features)
 - [Back-End Architecture (Python)](#-back-end-architecture-python)
 - [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
-- [Brand Assets](#-brand-assets)
-- [Roadmap](#-roadmap)
-- [Author](#-author)
 
 ---
 
