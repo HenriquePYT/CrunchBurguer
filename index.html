@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crunch Burger - Hamb&#250;rgueres artesanais feitos na brasa, batatas crocantes e bebidas geladas. Pe&#231;a online.">
+  <title>Crunch Burger | Hamburgueria Artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Crunch Burger - in&#237;cio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 11.5C3 9.567 7.029 8 12 8C16.971 8 21 9.567 21 11.5V12H3V11.5Z" fill="#D89A2B"/>
+            <path d="M4 13H20L18.8 17.2C18.52 18.18 17.62 18.85 16.6 18.85H7.4C6.38 18.85 5.48 18.18 5.2 17.2L4 13Z" fill="#8F2C22"/>
+            <path d="M2.5 12H21.5C21.776 12 22 12.224 22 12.5C22 12.776 21.776 13 21.5 13H2.5C2.224 13 2 12.776 2 12.5C2 12.224 2.224 12 2.5 12Z" fill="#E6C98A"/>
+            <path d="M6 7.2C6.8 5.9 9.1 5 12 5C14.9 5 17.2 5.9 18 7.2" stroke="#D89A2B" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="8.5" cy="10.2" r="0.7" fill="#F3D9A6"/>
+            <circle cx="12" cy="9.7" r="0.7" fill="#F3D9A6"/>
+            <circle cx="15.5" cy="10.2" r="0.7" fill="#F3D9A6"/>
+          </svg>
+        </span>
+        <span class="brand-name">Crunch <span class="brand-accent">Burger</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navega&#231;&#227;o principal">
+        <a href="#inicio" class="nav-link">In&#237;cio</a>
+        <a href="#cardapio" class="nav-link">Card&#225;pio</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <button class="cart-trigger" id="cart-trigger" aria-label="Abrir pedido" aria-haspopup="dialog">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 7V6C6 3.79086 7.79086 2 10 2H14C16.2091 2 18 3.79086 18 6V7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M3.5 7H20.5L19.2 19.2C19.09 20.23 18.22 21 17.19 21H6.81C5.78 21 4.91 20.23 4.8 19.2L3.5 7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M9 11C9 12.6569 10.3431 14 12 14C13.6569 14 15 12.6569 15 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span>Pedido</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero" aria-label="Destaque">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1920&h=1080&q=80" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow hero-eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          Hamburgueria artesanal
+        </p>
+        <h1 class="hero-title">Sabor de verdade, <span class="text-accent">crosta de respeito.</span></h1>
+        <p class="hero-lead">Smash burgers suculentos, batatas crocantes e bebidas geladas. Ingredientes selecionados, feitos na hora &mdash; do jeito que tem que ser.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cardapio">
+            Ver card&#225;pio
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost-light" href="#sobre">Nossa hist&#243;ria</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Carne artesanal</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">Na hora</span>
+            <span class="stat-label">Feito na brasa</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">4.9<span class="stat-star" aria-hidden="true">&#9733;</span></span>
+            <span class="stat-label">Amado pela galera</span>
+          </div>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#cardapio" aria-label="Rolar para o card&#225;pio">
+        <span>Rolar</span>
+        <svg width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M8 4V20M8 20L3 15M8 20L13 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </a>
+    </section>
+
+    <!-- Menu -->
+    <section class="section menu-section" id="cardapio" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Nosso card&#225;pio</p>
+            <h2 class="section-title" id="menu-heading">Escolha seu <span class="text-primary">crunch</span></h2>
+            <p class="section-lead">Cl&#225;ssicos da casa feitos com cuidado. Monte seu pedido e retire no balc&#227;o.</p>
+          </div>
+          <div class="category-filters" role="group" aria-label="Filtrar por categoria">
+            <button class="filter-btn active" data-filter="todos" aria-pressed="true">Todos</button>
+            <button class="filter-btn" data-filter="burgers" aria-pressed="false">Burgers</button>
+            <button class="filter-btn" data-filter="acompanhamentos" aria-pressed="false">Acompanhamentos</button>
+            <button class="filter-btn" data-filter="bebidas" aria-pressed="false">Bebidas</button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite">
+          <!-- Products rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Feature -->
+    <section class="section about-section" id="sobre" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-photo-frame">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&h=1500&q=80" alt="Hamb&#250;rguer artesanal suculento preparado na hora" class="about-photo" loading="lazy" width="1200" height="1500" decoding="async">
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-top">Desde</span>
+            <span class="about-badge-main">2024</span>
+            <span class="about-badge-bottom">feito com paix&#227;o</span>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Feito de verdade</p>
+          <h2 class="section-title" id="about-heading">Artesanal do p&#227;o <span class="text-primary">ao &#250;ltimo detalhe.</span></h2>
+          <p class="about-text">No Crunch Burger, a gente acredita que hamb&#250;rguer bom n&#227;o precisa de segredo: precisa de ingrediente de verdade, carne mo&#237;da na hora e uma chapa bem quente.</p>
+          <p class="about-text">Cada pedido &#233; montado na hora, com carinho e sem pressa &mdash; pra chegar at&#233; voc&#234; com aquela crosta dourada e o sabor que fica na mem&#243;ria.</p>
+          <ul class="feature-list">
+            <li class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3L13.8 8.2L19 10L13.8 11.8L12 17L10.2 11.8L5 10L10.2 8.2L12 3Z" fill="currentColor"/><path d="M18.5 14L19.35 16.15L21.5 17L19.35 17.85L18.5 20L17.65 17.85L15.5 17L17.65 16.15L18.5 14Z" fill="currentColor" opacity="0.7"/></svg>
+              </span>
+              <div>
+                <strong>Ingredientes selecionados</strong>
+                <p>Blend pr&#243;prio, p&#227;o macio e molhos feitos na casa.</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14H11L10 22L20 9H12L13 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>Feito na hora</strong>
+                <p>Do pedido &#224; chapa: quentinho, suculento e crocante.</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21C12 21 3 15 3 9.5C3 6.46243 5.46243 4 8.5 4C10.24 4 11.784 4.805 12.8 6.06C13.216 5.54 13.736 5.1 14.32 4.78C15.0 4.28 15.84 4 16.7 4C19.18 4 21.2 6.02 21.2 8.5C21.2 14.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>Feito com paix&#227;o</strong>
+                <p>Receitas que a gente tem orgulho de servir.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo banner -->
+    <section class="promo-banner" aria-label="Promo&#231;&#227;o">
+      <div class="container promo-inner">
+        <div class="promo-copy reveal">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line" aria-hidden="true"></span>Combo da casa</p>
+          <h2 class="promo-title">Monte seu combo e <span class="text-accent">turbine o crunch.</span></h2>
+          <p class="promo-text">Escolha um burger, adicione uma batata crocante e uma bebida gelada. O pedido perfeito existe.</p>
+        </div>
+        <a class="btn btn-primary btn-light-text reveal" href="#cardapio">Montar meu pedido</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contato">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 11.5C3 9.567 7.029 8 12 8C16.971 8 21 9.567 21 11.5V12H3V11.5Z" fill="#D89A2B"/>
+              <path d="M4 13H20L18.8 17.2C18.52 18.18 17.62 18.85 16.6 18.85H7.4C6.38 18.85 5.48 18.18 5.2 17.2L4 13Z" fill="#C04A3E"/>
+              <path d="M2.5 12H21.5C21.776 12 22 12.224 22 12.5C22 12.776 21.776 13 21.5 13H2.5C2.224 13 2 12.776 2 12.5C2 12.224 2.224 12 2.5 12Z" fill="#E6C98A"/>
+            </svg>
+          </span>
+          <span class="brand-name">Crunch <span class="brand-accent">Burger</span></span>
+        </div>
+        <p class="footer-tagline">Hamb&#250;rguer artesanal de verdade.<br>Feito na hora, com carinho.</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Navega&#231;&#227;o</h3>
+        <ul class="footer-links">
+          <li><a href="#inicio">In&#237;cio</a></li>
+          <li><a href="#cardapio">Card&#225;pio</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Hor&#225;rio</h3>
+        <ul class="footer-info">
+          <li>Ter a Dom</li>
+          <li class="footer-highlight">18h &#224;s 23h</li>
+          <li class="footer-muted">Segunda: fechado</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Contato</h3>
+        <ul class="footer-info">
+          <li>Rua do Sabor, 123 - Centro</li>
+          <li class="footer-highlight">(11) 99999-0000</li>
+          <li class="footer-muted">ola@crunchburger.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Crunch Burger. Todos os direitos reservados.</p>
+      <p class="footer-note">Imagens via Unsplash (uso ilustrativo).</p>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Seu pedido</p>
+          <h2 class="cart-title" id="cart-title">Sacola</h2>
+        </div>
+        <button class="icon-btn cart-close" id="cart-close" aria-label="Fechar sacola">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="cart-body" id="cart-items">
+        <!-- Cart items rendered by JS -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-totals">
+          <div class="cart-total-row">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">R$ 0,00</span>
+          </div>
+          <div class="cart-total-row cart-total-row-main">
+            <span>Total</span>
+            <span id="cart-total">R$ 0,00</span>
+          </div>
+        </div>
+
+        <div class="checkout-form" id="checkout-form">
+          <label class="field-label" for="customer-name">Seu nome <span class="field-optional">(para retirada)</span></label>
+          <input class="field-input" type="text" id="customer-name" name="customer-name" placeholder="Como podemos te chamar?" autocomplete="name" maxlength="60">
+          <label class="field-label" for="order-note">Observa&#231;&#227;o</label>
+          <textarea class="field-input field-textarea" id="order-note" name="order-note" placeholder="Ex: sem cebola, ponto da carne..." rows="2" maxlength="140"></textarea>
+        </div>
+
+        <p class="cart-note">* Pedido de demonstra&#231;&#227;o (front-end). Nenhum pagamento &#233; processado.</p>
+        <button class="btn btn-primary btn-full" id="checkout-btn">
+          Finalizar pedido
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order success modal -->
+  <div class="modal-overlay" id="success-overlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="success-title">
+      <div class="modal-icon" aria-hidden="true">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M20 7L9.5 17.5L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <p class="eyebrow eyebrow-center"><span class="eyebrow-line" aria-hidden="true"></span>Pedido recebido<span class="eyebrow-line" aria-hidden="true"></span></p>
+      <h2 class="modal-title" id="success-title">Bora pro <span class="text-primary">crunch!</span></h2>
+      <p class="modal-message" id="success-message">Seu pedido foi anotado.</p>
+      <div class="modal-summary" id="success-summary"></div>
+      <button class="btn btn-primary" id="success-close">Fechar</button>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
